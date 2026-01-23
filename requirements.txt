@@ -1,0 +1,5 @@
+kafka-python
+pydantic==1.10.17
+cassandra-driver==3.29.2
+pytest==8.3.2
+pytest-asyncio==0.23.8
